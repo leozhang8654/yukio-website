@@ -403,7 +403,7 @@ imageDialog.addEventListener('close', () => { document.body.style.overflow = '';
 
 const platforms = {
   apple: { available: true, version: 'v5.3', requirement: 'macOS 13+ · Apple silicon', type: 'ZIP · 76.5 MB', label: 'downloadApple', detail: 'downloadAppleDetail', install: 'installApple' },
-  intel: { available: true, version: 'v0.4.6', requirement: 'Intel Mac', type: 'DMG', label: 'downloadApple', detail: 'downloadIntelDetail', install: 'installIntel', url: 'https://github.com/leo-zhang-source/yukio-desktop-pet/releases/download/v0.4.6/Yukio-0.4.6-macOS.dmg' },
+  intel: { available: true, version: 'v0.4.6', requirement: 'Intel Mac', type: 'DMG', label: 'downloadApple', detail: 'downloadIntelDetail', install: 'installIntel', url: 'https://github.com/leozhang8654/yukio-desktop-pet/releases/download/v0.4.6/Yukio-0.4.6-macOS.dmg' },
   windows: { available: false, version: 'downloadPaused', requirement: 'Windows', type: '', detail: 'downloadWindowsDetail', install: 'installUnavailable' },
 };
 const initialPlatform = storage.get('yukio-platform', /Windows/i.test(navigator.userAgent) ? 'windows' : 'apple');
@@ -432,7 +432,7 @@ function updateDownload() {
   $('#download-detail').innerHTML = t(data.detail);
   $('#install-note').textContent = t(data.install);
   $('.install-guide span:first-child').textContent = t('downloadInstallGuide');
-  const releasePage = 'https://github.com/leo-zhang-source/yukio-desktop-pet/releases/tag/v0.4.6';
+  const releasePage = 'https://github.com/leozhang8654/yukio-desktop-pet/releases/tag/v0.4.6';
   $('.install-guide').href = data.url ? releasePage : `download.html?lang=${language}#install`;
   const checksums = $('.download-secondary a');
   checksums.href = data.url ? releasePage : 'downloads/SHA256SUMS.txt';

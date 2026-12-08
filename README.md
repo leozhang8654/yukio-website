@@ -1,8 +1,8 @@
 # Yukio website
 
-The English / Chinese promotional website for [Yukio](https://github.com/leo-zhang-source/yukio-desktop-pet), with original character artwork, twelve animations, a draggable companion, workbench previews and Mac downloads.
+The English / Chinese promotional website for [Yukio](https://github.com/leozhang8654/yukio-desktop-pet), with original character artwork, twelve animations, a draggable companion, workbench previews and Mac downloads.
 
-Public website: https://leo-zhang-source.github.io/yukio-website/
+Public website: https://leozhang8654.github.io/yukio-website/
 
 ## Local preview
 
